@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : "Jonas Casper"
 title_separator          : "-"
 name                     : &name "Jonas Casper"
-description              : &description "PhD Student LMU Munich"
+description              : &description "Economist at ifo Institute"
 url                      : https://jonascasper.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "https://github.com/JonasCasper/github.io"
@@ -82,7 +82,7 @@ analytics:
 author:
   name             : "Jonas Casper"
   avatar           : "website_picture.png"
-  bio              : "PhD Student, Department of Economics LMU Munich"
+  bio              : "Economist, ifo Institute"
   location         : #"Location"
   employer         :
   pubmed           : #"https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
