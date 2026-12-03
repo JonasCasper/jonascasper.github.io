@@ -10,7 +10,7 @@ redirect_from:
 
 **Hi!**
 
-I was an Economics PhD Student at [LMU Munich](https://www.econ.lmu.de/en/) with a research interest in international trade, spatial economics, and macroeconomics. I will be joining the University of Zurich as a Post-Doc. 
+I finished my PhD at [LMU Munich](https://www.econ.lmu.de/en/) with a focus on international trade, spatial economics, and macroeconomics. I will be joining the University of Zurich as a Post-Doc. 
 
 You can find my CV [here](https://jonascasper.github.io/files/CV_JC.pdf).
 
